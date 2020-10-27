@@ -6,6 +6,7 @@
     - Server side or client side calculations?
         - If client side, what react library? D3?
         - If server side, what library? Already build in?
+- SOW Generator?
 
 ## Server Side
 - DataAccess and the repository pattern
